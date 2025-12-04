@@ -1,10 +1,18 @@
-#performing addition and subtraction of two numbers
+# add, subtract, two numbers
 
-n1 = int(input("Enter the first number: "))
-n2 = int(input("Enter the second number: "))
+num1 = int(input("Enter first number: "))
+num2 = int(input("Enter second number: "))
 
-add = n1 + n2
-sub = n1 - n2
+sum = num1 + num2
+diff = num1 - num2
+mult = num1 * num2
 
-print(f"Addition of {n1} and {n2} is : {add}")
-print(f"Subtraction of {n1} and {n2} is : {sub}")
+if num2 != 0:
+    div = num1 / num2
+else:
+    div = "cannot divide by zero"
+
+print("sum of two numbers:", sum)
+print("difference of two numbers :", diff)
+print("multiplication of two numbers :", mult)
+print("Division of two numbers :", div)
